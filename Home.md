@@ -1,7 +1,7 @@
 Welcome to the wikitests wiki!
 
 ### Content
-- # [The Purpose](#Purpose)
+- [Purpose](#Purpose)
 
 
 -
