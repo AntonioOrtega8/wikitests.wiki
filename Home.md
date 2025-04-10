@@ -1,6 +1,6 @@
 Welcome to the wikitests wiki!
 
-### Content
+## Content
 - [Purpose](Purpose)
 - [Wiki Conventions](#Wiki-Conventions)
 - [Intended Audience and Reading Suggestions](#Intended-Audience-and-Reading-Suggestions) 
