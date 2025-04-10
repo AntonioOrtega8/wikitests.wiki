@@ -48,5 +48,5 @@ Welcome to the wikitests wiki!
 
 It should come down here
 
-## [Purpose]
+## Purpose
 The purpose of this page is to scroll down
