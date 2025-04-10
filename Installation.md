@@ -1,5 +1,5 @@
 ## Content
-- [System Requirements](System Requirements)
+- [System Requirements](System-Requirements)
 - [Software](Software)
 
 
