@@ -1,2 +1,2 @@
 Table Of Contents
-* [Installation](#Installation)
+* [Installation](Installation)
