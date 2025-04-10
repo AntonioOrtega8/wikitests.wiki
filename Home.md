@@ -9,7 +9,7 @@ Welcome to the wikitests wiki!
 
 
 
-Purpose
+## Purpose
 
 ## Wiki Conventions
 
