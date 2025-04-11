@@ -2,7 +2,7 @@
 * [Home](Home)
 
 #SDD
-* [SDD Introduction](SDD Introduction)
+* [Introduction](SDD-Introduction)
 
 
 
