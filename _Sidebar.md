@@ -1,7 +1,7 @@
 ### Table Of Contents
 * [Home](Home)
 
-#SDD
+## SDD
 * [Introduction](SDD-Introduction)
 * [Design Considerations](SDD-Design-Considerations)
 * [Architectural Strategies](SDD-Architectural-Strategies)
