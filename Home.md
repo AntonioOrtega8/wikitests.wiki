@@ -1,3 +1,4 @@
+![](https://github.com/AntonioOrtega8/wikitests/blob/main/pics/Wiki_Home.png)
 Welcome to the wikitests wiki!
 
 ## Content
