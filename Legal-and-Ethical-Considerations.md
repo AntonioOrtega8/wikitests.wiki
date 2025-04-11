@@ -1,4 +1,3 @@
-### Legal and Ethical Considerations
 
 ## Content
 - [Legal and Ethical Considerations](#legal-and-ethical-considerations)
