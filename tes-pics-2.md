@@ -1,1 +1,1 @@
-![](https://github.com/AntonioOrtega8/wikitests/blob/main/pics/Wiki_Home(1).png)
+![](https://cdn.pixabay.com/photo/2016/12/18/21/23/brick-wall-1916752_640.jpg)
